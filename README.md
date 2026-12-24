@@ -27,6 +27,8 @@ A curated list of awesome Ghana (Ghanaian) apis, frameworks, libraries, resource
 
 _Useful Ghana Software Deveopment related websites._
 
+- [devatlas](https://devatlas-xi.vercel.app) — An open index of where developers build, homed in Ghana: 700+ developers ranked by region from public GitHub data, on an interactive globe. Static, no sign-in, no tracking.
+
 # Jobs
 
 - This list is currently empty, but you can add to it by opening a merge request.
